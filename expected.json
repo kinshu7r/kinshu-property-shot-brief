@@ -1,0 +1,22 @@
+{
+  "runtime_seconds": 9,
+  "timeline": [
+    {
+      "id": "exterior",
+      "start": 0,
+      "end": 4,
+      "missing_footage": false,
+      "unverified_claims": []
+    },
+    {
+      "id": "balcony",
+      "start": 4,
+      "end": 9,
+      "missing_footage": true,
+      "unverified_claims": [
+        "south-facing",
+        "water-view"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "claims": {
+    "water-view": false
+  },
+  "footage": [
+    "exterior"
+  ],
+  "shots": [
+    {
+      "id": "exterior",
+      "seconds": 4,
+      "claims": []
+    },
+    {
+      "id": "balcony",
+      "seconds": 5,
+      "claims": [
+        "water-view",
+        "south-facing"
+      ]
+    }
+  ]
+}
